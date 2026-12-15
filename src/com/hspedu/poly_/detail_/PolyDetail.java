@@ -21,6 +21,14 @@ public class PolyDetail {
         animal.run();
         animal.show();
         animal.sleep();
-        
+
+        /**
+         * 现在我希望可以调用Cat的catchMouse方法
+         * 多态的向下转型
+         * 语法：子类类型 引用名 = (子类类型) 父类引用
+         */
+
+        Cat cat = (Cat) animal;
+        cat.catchMouse();
     }
 }
